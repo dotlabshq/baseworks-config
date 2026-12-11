@@ -2,6 +2,10 @@
   "name": "@baseworks/config",
   "version": "0.1.3",
   "description": "Lightweight layered config loader for CLI tools and services — TOML (default), YAML or JSON, per-file by extension, project-local over global.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dotlabshq/baseworks-config.git"
+  },
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -16,7 +20,9 @@
   },
   "files": [
     "dist",
-    "src"
+    "src",
+    "!src/__tests__",
+    "!src/**/*.test.ts"
   ],
   "scripts": {
     "build": "tsup",
